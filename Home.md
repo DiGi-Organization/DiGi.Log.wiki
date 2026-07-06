@@ -1,5 +1,3 @@
-# DiGi.Log Wiki
-
 Standard logging interface wrapper establishing diagnostic configurations and shared output targets across all plugins.
 
 * **Target Framework:** `netstandard2.0`
